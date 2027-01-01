@@ -1,5 +1,5 @@
 {% set name = "magic-class" %}
-{% set version = "0.7.25" %}
+{% set version = "0.7.26" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 3fcb04010e1b22f792bcf1bb74bf7a42227a270cdc5d48cdae936e9d2bb96594
+  sha256: 6abea9f21add5c9c09561d61633ebc8d526f27bca2e2ff46c9a5eb2ff83583fd
 
 build:
   noarch: python
